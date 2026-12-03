@@ -6,8 +6,16 @@ Read and post comments for DSH-market plugins directly inside [DeepSeek Harness]
 
 ## Install
 
+From GitHub source:
+
 ```sh
-dsh plugin --profile web add @kid-wang/dsh-market-inline-comments
+dsh plugin --profile web add https://github.com/kid-wang/dsh-market-inline-comments
+```
+
+Or install the prebuilt tarball from the [v0.1.2 Release](https://github.com/kid-wang/dsh-market-inline-comments/releases/tag/v0.1.2):
+
+```sh
+dsh plugin --profile web add https://github.com/kid-wang/dsh-market-inline-comments/releases/download/v0.1.2/dsh-market-inline-comments-0.1.2.tgz
 ```
 
 Or find **DSH Market Inline Comments** in the DSH-market plugin market / Discover tab and click Install.
